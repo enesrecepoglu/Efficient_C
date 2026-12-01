@@ -21,7 +21,7 @@ void swap(int a, int b){
     a = b;
     b = temp;
     /*
-        Notice that it's swapped only in the function scope NOT in global scope because
+        Notice that it's swapped only in the function scope NOT in main scope because
         values are passed by value not by reference
     */ 
     printf("swap: a = %d, b = %d\n", a, b);
