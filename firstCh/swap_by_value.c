@@ -22,7 +22,8 @@ void swap(int a, int b){
     b = temp;
     /*
         Notice that it's swapped only in this function scope only NOT in main scope because
-        values are passed by value not by reference
+        values are passed by value not by reference. So main and swap function each has a different
+        variables called a and b
     */ 
     printf("swap: a = %d, b = %d\n", a, b);
 }
